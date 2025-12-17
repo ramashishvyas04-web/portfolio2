@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+nav {
+    background: #222;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00ffcc;
+}
+
+/* Sections */
+section {
+    padding: 60px 20px;
+    text-align: center;
+    animation: fadeIn 1.5s ease-in;
+}
+
+h1 {
+    margin-bottom: 15px;
+}
+
+p {
+    max-width: 600px;
+    margin: auto;
+    font-size: 18px;
+}
+
+/* Home */
+#home {
+    background: linear-gradient(to right, #00bcd4, #009688);
+    color: white;
+}
+
+/* Buttons */
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: white;
+    color: #009688;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #222;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skill-box {
+    background: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    background: #009688;
+    color: white;
+    transform: translateY(-10px);
+}
+
+/* Contact */
+input, textarea {
+    width: 80%;
+    max-width: 400px;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Dark Mode */
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+.dark-mode nav {
+    background: #000;
+}
+
+.dark-mode section {
+    background: transparent;
+}
+
+.dark-mode .skill-box {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark-mode footer {
+    background: #000;
+}
+
+/* Dark Mode Button */
+#darkModeBtn {
+    margin-left: 20px;
+    padding: 8px 15px;
+    background: #00ffcc;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input, textarea {
+    width: 80%;
+    max-width: 400px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    nav {
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 10px 0;
+    }
+
+    #darkModeBtn {
+        margin-top: 10px;
+    }
+
+    section {
+        padding: 40px 10px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .skills {
+        flex-direction: column;
+    }
+
+    input, textarea {
+        width: 90%;
+    }
+}
+
